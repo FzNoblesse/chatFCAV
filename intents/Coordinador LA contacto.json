@@ -1,0 +1,42 @@
+{
+  "id": "e572911a-d6f6-4378-8275-6bac52c4f287",
+  "name": "Coordinador LA contacto",
+  "auto": true,
+  "contexts": [
+    "contextoLA"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "contextoLA",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Puedes contactarte con el Dr. Cesar Iván mediante su correo institucional el cual es el siguiente: coordinadorla.fcav@uat.edu.mx"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

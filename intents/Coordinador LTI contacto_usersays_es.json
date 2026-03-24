@@ -1,0 +1,77 @@
+[
+  {
+    "id": "00189215-4f27-4a27-bf51-d64afac6d54c",
+    "data": [
+      {
+        "text": "como me puedo poner en contacto con él?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "972194cc-7111-4145-b179-b0e47649334e",
+    "data": [
+      {
+        "text": "dame su correo",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "e5587a01-0144-451d-92a0-f43b37d518ae",
+    "data": [
+      {
+        "text": "sabes como poder contactar al coordinador de lti?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "bb865e4b-369d-4c8d-a4d1-cc6cdd499c68",
+    "data": [
+      {
+        "text": "como puedo ponerme en contacto con el dr ",
+        "userDefined": false
+      },
+      {
+        "text": "haces",
+        "meta": "@sys.person",
+        "alias": "person",
+        "userDefined": true
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "f108af99-59f1-417b-aec4-d716db64ceaf",
+    "data": [
+      {
+        "text": "me puedes dar algún contacto?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

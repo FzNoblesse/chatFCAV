@@ -1,0 +1,35 @@
+{
+  "id": "e9bcb9b6-180f-437c-a91b-34e08328bd59",
+  "name": "Perfil de egreso en Administracion",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Desarrollar pequeñas, medianas y grandes empresas innovadoras en los diferentes sectores, aplicando el proceso administrativo desde una visión estratégica para un contexto nacional e internacional. Elaborar e Interpretar Estados financieros para la toma de decisiones y propuestas de mejora en relación al capital de trabajo y buscar las mejores fuentes de financiamiento para la empresa con un sentido crítico, empático y responsable.\nTomar decisiones sobre la mezcla de mercadotecnia basados en la investigación de mercados para establecer las mejores estrategias en las diferentes áreas de la organización buscando el enfoque al cliente optimizando sus recursos. Tomar decisiones desde un nivel estratégico de la organización, proporcionando alternativas para el desarrollo de la empresa y productividad del talento humano con un enfoque sistémico."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

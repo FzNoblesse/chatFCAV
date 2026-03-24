@@ -1,0 +1,41 @@
+{
+  "id": "65febae1-4c3a-4981-be9a-7d3fcfc2f301",
+  "name": "Coordinador LEDS nombre",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "contextoLEDS",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "El coordinador de la carrera de Licenciado en Economía y Desarrollo Sustentable es el Dr. Luis Alberto Mendoza Rivas.",
+            "El coordinador de LEDS es el Dr. Luis Alberto Mendoza Rivas."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

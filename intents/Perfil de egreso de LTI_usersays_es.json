@@ -1,0 +1,64 @@
+[
+  {
+    "id": "5b3774d7-62e2-40f7-9e36-5f2c2eec4318",
+    "data": [
+      {
+        "text": "perfil lti",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "62ac402c-bc2e-4b79-ab2e-954ceb2f0363",
+    "data": [
+      {
+        "text": "perfil licenciado en tecnologias de la informacion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "1c5c5ce1-369d-4455-9b6c-f1b832a3b2c8",
+    "data": [
+      {
+        "text": "perfil egreso lti",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "38ee7670-58d6-44ef-86cb-d3d8fd4ed109",
+    "data": [
+      {
+        "text": "Cual ",
+        "userDefined": false
+      },
+      {
+        "text": "es",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      },
+      {
+        "text": " el perfil de egreso de licenciado en tecnologias de la informacion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

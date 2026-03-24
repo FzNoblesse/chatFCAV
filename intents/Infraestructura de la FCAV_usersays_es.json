@@ -1,0 +1,28 @@
+[
+  {
+    "id": "3389b1b3-221d-486b-af64-9b9ff169fbf4",
+    "data": [
+      {
+        "text": "Capacitacion de aulas de la FCAV",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "eaf5ed39-213b-4a3f-b3ae-67f1bf2cf69a",
+    "data": [
+      {
+        "text": "Infraestructura de la FCAV",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

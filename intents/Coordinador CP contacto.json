@@ -1,0 +1,57 @@
+{
+  "id": "bc1e2052-5cb3-4a3b-9c20-ed1a7297f357",
+  "name": "Coordinador CP contacto",
+  "auto": true,
+  "contexts": [
+    "contextoCP"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "contextoCP",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "65e0c793-91eb-482f-b6a2-df3bfcd2a41a",
+          "name": "person",
+          "required": false,
+          "dataType": "@sys.person",
+          "value": "$person",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Puedes ponerte en contacto mediante su correo institucional, el cual es el siguiente: coordinadorcp.fcav@uat.edu.mx"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

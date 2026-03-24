@@ -1,0 +1,41 @@
+{
+  "id": "e9de56bd-4535-4463-ba42-1cf521449e6d",
+  "name": "Nombre coordinador LTI",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "contextoLTI",
+          "lifespan": 10
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "El coordinador de la carrera de Licenciado en Tecnologías de la Información es el Dr. Gerardo Haces Atondo.",
+            "El coordinador de LTI es el Dr. Gerardo Haces Atondo."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

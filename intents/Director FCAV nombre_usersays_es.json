@@ -1,0 +1,41 @@
+[
+  {
+    "id": "94a35cd9-fbab-4f48-80f0-e3a7b70dd937",
+    "data": [
+      {
+        "text": "cual es el nombre completo del director de la facultad de comercio?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "72804c03-0f14-473c-aeee-d1cf11a56242",
+    "data": [
+      {
+        "text": "como se llama el director de la fcav",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "9924f924-2a5e-4780-9c9e-1469355e6aa4",
+    "data": [
+      {
+        "text": "quien es el director de comercio?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

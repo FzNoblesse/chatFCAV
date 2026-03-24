@@ -1,0 +1,103 @@
+[
+  {
+    "id": "9da7a00b-ec14-480e-9823-968fd3a971df",
+    "data": [
+      {
+        "text": "dime una manera donde pueda hablar con el",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "34863a9d-7def-4107-8bbf-bc0012dbbfbe",
+    "data": [
+      {
+        "text": "dame su correo",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c7f2aadd-0ebb-431d-a5b7-d0173acf395a",
+    "data": [
+      {
+        "text": "sabes de algun correo de contacto?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "32d5553c-30df-4502-ba65-734f3dbd902c",
+    "data": [
+      {
+        "text": "como puedo contactarlo?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "d1aa226c-38ee-444e-bde8-d72e1f1f1c3b",
+    "data": [
+      {
+        "text": "me puedes dar algún contacto del coordinador de cp?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "947eb70b-08c0-4f3c-b086-28eabba80105",
+    "data": [
+      {
+        "text": "me podrías dar el correo del correo del coordinador de cp?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "0edd001b-8f05-4212-94b9-db32dfd6c4ef",
+    "data": [
+      {
+        "text": "dime como me puedo poner en contacto con el ",
+        "userDefined": false
+      },
+      {
+        "text": "dr colunga",
+        "meta": "@sys.person",
+        "alias": "person",
+        "userDefined": true
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

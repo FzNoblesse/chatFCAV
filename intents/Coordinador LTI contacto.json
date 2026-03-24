@@ -1,0 +1,57 @@
+{
+  "id": "d1fe83ad-f62c-4a21-931a-e500354595c0",
+  "name": "Coordinador LTI contacto",
+  "auto": true,
+  "contexts": [
+    "contextoLTI"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "contextoLTI",
+          "lifespan": 10
+        }
+      ],
+      "parameters": [
+        {
+          "id": "21ee204f-9bf2-47e0-ab97-9592506f4b1d",
+          "name": "person",
+          "required": false,
+          "dataType": "@sys.person",
+          "value": "$person",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Puedes contactarte con el Dr. Gerardo mediante su correo institucional el cual es el siguiente: coordinadorlti.fcav@uat.edu.mx"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

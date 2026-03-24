@@ -1,0 +1,54 @@
+[
+  {
+    "id": "b497640f-de5f-47a3-8f3e-96d75e43adbc",
+    "data": [
+      {
+        "text": "perfil la",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "99185289-d2d0-413f-8e7d-d7b91f26f3ff",
+    "data": [
+      {
+        "text": "perfil licenciado en administracion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "34525b16-0f32-42f5-9214-7ab66e01be69",
+    "data": [
+      {
+        "text": "perfil lic administracion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "03392276-829d-4076-b0c4-49d7c38b40ae",
+    "data": [
+      {
+        "text": "Perfil de egreso de Licenciado en Administración",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

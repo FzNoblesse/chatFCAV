@@ -1,0 +1,78 @@
+[
+  {
+    "id": "16d6caf1-1cfd-4d60-8787-2f9da6f20d96",
+    "data": [
+      {
+        "text": "Donde puedo encontrar ",
+        "userDefined": false
+      },
+      {
+        "text": "la FCAV",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "1da046a5-1382-48f9-99e1-934aaf6ebee6",
+    "data": [
+      {
+        "text": "Ubicacion de ",
+        "userDefined": false
+      },
+      {
+        "text": "la FCAV",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "1f5fd3f7-4933-4fb6-9e8f-afee0499514c",
+    "data": [
+      {
+        "text": "Donde se encuentra ",
+        "userDefined": false
+      },
+      {
+        "text": "la FCAV",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "4726249b-f359-4f1f-8d2c-903976d0987a",
+    "data": [
+      {
+        "text": "Direccion de ",
+        "userDefined": false
+      },
+      {
+        "text": "FCAV",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

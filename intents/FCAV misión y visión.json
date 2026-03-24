@@ -1,0 +1,60 @@
+{
+  "id": "848febbc-e45f-4886-beb3-904e4bf62998",
+  "name": "FCAV misión y visión",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "87ab66f4-461a-4d3f-b21e-a9013cbe4f25",
+          "name": "location",
+          "required": false,
+          "dataType": "@sys.location",
+          "value": "$location",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Nuestra misión es “Formar profesionistas de cambio en áreas contables, administrativas, informáticas y económicas, capaces de generar soluciones prácticas a las problemáticas del entorno globalizado, contribuyendo al crecimiento sostenible de las regiones, mediante una formación basada en programas académicos de calidad y la investigación pertinente. Ofreciendo así, un egresado con valores y calidad competitiva a nivel nacional e internacional”."
+          ],
+          "condition": ""
+        },
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Nuestra visión es ser una Facultad con referencia a nivel nacional e internacional en las áreas económico-administrativas, incluyente y socialmente responsable, reconocida por la calidad educativa, el compromiso institucional y por la contribución a la solución de los problemas prioritarios de la sociedad."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

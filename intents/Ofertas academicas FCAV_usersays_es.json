@@ -1,0 +1,61 @@
+[
+  {
+    "id": "c599c854-23c8-407d-a763-8a37a018a3ad",
+    "data": [
+      {
+        "text": "Ofertas academicas",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "57dbdb00-61e6-4f13-bd6e-73f4599fee97",
+    "data": [
+      {
+        "text": "¿Con que ofertas académicas cuenta ",
+        "userDefined": false
+      },
+      {
+        "text": "la FCAV",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "9c66df3b-5b3c-410d-83f8-ab26042007c3",
+    "data": [
+      {
+        "text": "¿Cuáles son las ofertas académicas de ",
+        "userDefined": false
+      },
+      {
+        "text": "la FCAV",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

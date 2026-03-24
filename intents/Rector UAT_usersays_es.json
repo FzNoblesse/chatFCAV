@@ -1,0 +1,64 @@
+[
+  {
+    "id": "b35ddc31-9767-4243-beaf-73a07825e167",
+    "data": [
+      {
+        "text": "quien ",
+        "userDefined": false
+      },
+      {
+        "text": "es el rector de la uat",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "f5a77e35-56aa-4477-8703-07df2372b1da",
+    "data": [
+      {
+        "text": "quien es el rector?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c9b3d46a-2b4a-4b58-b3ca-812a6603abf1",
+    "data": [
+      {
+        "text": "como se llama el rector",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "975ef7a1-9553-4b22-b9a1-7e90fd63c5ed",
+    "data": [
+      {
+        "text": "como se llama el rector de la uat?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

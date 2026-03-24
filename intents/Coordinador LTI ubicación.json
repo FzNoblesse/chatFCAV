@@ -1,0 +1,42 @@
+{
+  "id": "3747670f-69e0-4573-8ad1-bd7b3ebd0d8f",
+  "name": "Coordinador LTI ubicación",
+  "auto": true,
+  "contexts": [
+    "contextoLTI"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "contextoLTI",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Puedes encontrarlo subiendo las escaleras que están enfrente de dirección, a mano derecha. En la oficina tal puedes preguntar por él y pasar a su cubículo."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

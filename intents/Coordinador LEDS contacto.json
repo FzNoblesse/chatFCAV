@@ -1,0 +1,42 @@
+{
+  "id": "0698b3bf-9ab1-4182-9ee5-a930d6a327a8",
+  "name": "Coordinador LEDS contacto",
+  "auto": true,
+  "contexts": [
+    "contextoLEDS"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "contextoLEDS",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Puedes ponerte en contacto mediante su correo institucional el cual es el siguiente: coordinadorleds.fcav@uat.edu.mx"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

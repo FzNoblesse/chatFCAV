@@ -1,0 +1,37 @@
+{
+  "id": "d052cc3d-aae9-4f69-9294-41277d581ba2",
+  "name": "Desconocimiento default",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "input.unknown",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "¡Lo siento, pero no tengo información a lo que te refieres!",
+            "Solo puedo responder relacionado a nuestra FCAV, ¡lo siento!",
+            "Lo siento, no puedo proporcionarte una respuesta, prueba preguntar algo diferente."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": true,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

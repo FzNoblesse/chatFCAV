@@ -1,0 +1,41 @@
+[
+  {
+    "id": "a071e4cf-b019-4ec3-bc7a-f8ed375a8298",
+    "data": [
+      {
+        "text": "como puedo llegar al taller?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "29854508-8455-45dc-a523-7f3237de059d",
+    "data": [
+      {
+        "text": "donde está el taller?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "d88f9047-12c7-4417-ae31-a452f7eacd0e",
+    "data": [
+      {
+        "text": "donde puedo encontrar el taller de santos?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

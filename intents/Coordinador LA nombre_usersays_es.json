@@ -1,0 +1,54 @@
+[
+  {
+    "id": "526eb68f-f40b-432a-b4d9-91b9a1238420",
+    "data": [
+      {
+        "text": "LA",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 1,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "1e231c8c-636d-4ccb-8ac5-ad7ca31c0264",
+    "data": [
+      {
+        "text": "quien es el coordi de admin",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c44fdd62-f63b-49d3-b9cb-aab21897a109",
+    "data": [
+      {
+        "text": "como se llama el coordinador de la?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "b30f1061-6aee-475a-95b4-0c94e5824624",
+    "data": [
+      {
+        "text": "quien es el coordinador de la?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

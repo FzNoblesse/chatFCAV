@@ -1,0 +1,35 @@
+{
+  "id": "38bc1408-f48b-4f72-9ebf-3ee0870a98f2",
+  "name": "Infraestructura de la FCAV",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "•\tBiblioteca para Licenciatura\n•\tBiblioteca para Posgrado\n•\tCentro de cómputo con capacidad para 150 equipos de cómputo\n•\tAuditorio para conferencias y eventos académicos\n•\tSala para videoconferencias (ANFECA)\n•\tRed inalámbrica para 500 equipos concurrentes con acceso a Internet\n•\tEquipos de alta resolución para proyección de datos y video\n•\t41 aulas debidamente acondicionadas y climatizadas"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

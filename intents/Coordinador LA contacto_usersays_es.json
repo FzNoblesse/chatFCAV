@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9bd902f7-68c0-43c3-af11-82a80837ef49",
+    "data": [
+      {
+        "text": "como puedo comunicarme con el?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "8cf06330-8b5d-445c-b487-3c209525299d",
+    "data": [
+      {
+        "text": "como puedo ponerme en contacto con el?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "334138cb-dcff-4f8b-8d7d-6701abcd4d16",
+    "data": [
+      {
+        "text": "dame su correo",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "3e715eac-228b-4af2-adc8-bd115b341176",
+    "data": [
+      {
+        "text": "sabes como contactarlo?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "63bfbc6f-b0dd-4bda-b381-62dada20e8e3",
+    "data": [
+      {
+        "text": "como puedo ponerme en contacto con el coordi de admin",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

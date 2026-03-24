@@ -1,0 +1,50 @@
+{
+  "id": "dd6e850a-3f0a-4720-871a-0a57d8a54ff7",
+  "name": "Ofertas academicas FCAV",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "5155bb22-fa4e-4a50-9cdf-d5406a5984bb",
+          "name": "location",
+          "required": false,
+          "dataType": "@sys.location",
+          "value": "$location",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "1.Doctorado en Ciencias Administrativas.\n\n2.Maestría en Dirección Empresarial con énfasis en: Finanzas, Mercadotecnia, Recursos Humanos, Sistemas y Negocios Electrónicos y Administración Estratégica.\n\n3. Contador Público.                                                                                                                                                                        \n\n4. Licenciado en Administración.\n\n5. Licenciado en Tecnologías de la Información.\n\n6. Licenciado en Economía y Desarrollo Sustentable."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

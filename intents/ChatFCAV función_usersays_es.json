@@ -1,0 +1,38 @@
+[
+  {
+    "id": "5e7a3131-652d-4f0d-b022-fb8669f251f9",
+    "data": [
+      {
+        "text": "por qué fuiste creado",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "7b531a05-6d29-4fbb-bb09-4e59333de9d0",
+    "data": [
+      {
+        "text": "cuál ",
+        "userDefined": false
+      },
+      {
+        "text": "es",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      },
+      {
+        "text": " tu función?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

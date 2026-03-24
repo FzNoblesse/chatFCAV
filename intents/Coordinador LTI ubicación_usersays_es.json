@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1e9bec00-6ab5-4da3-bc1e-c1d253d8b96e",
+    "data": [
+      {
+        "text": "como puedo encontrarlo?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "957c8837-3d66-41d4-8d87-f63e5f86ca73",
+    "data": [
+      {
+        "text": "sabes donde es su oficina?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "e69c8cf8-5756-48ec-843a-57c677efb8f6",
+    "data": [
+      {
+        "text": "donde lo puedo buscar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "7d624e58-ad56-4cb1-8bea-bd5cabd22b0c",
+    "data": [
+      {
+        "text": "como lo encuentro?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "bc2d1340-e9a6-4a68-b799-bd7837195f82",
+    "data": [
+      {
+        "text": "donde lo puedo encontrar?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

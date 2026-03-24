@@ -1,0 +1,64 @@
+[
+  {
+    "id": "af79cc00-e762-4acf-ba11-82b7cc552caa",
+    "data": [
+      {
+        "text": "perfil de egreso cp",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "40116bfd-55d9-41e9-929e-1a9e61c2ae58",
+    "data": [
+      {
+        "text": "perfil cp",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "864810dd-906e-4d50-84f6-f0d975fa1794",
+    "data": [
+      {
+        "text": "perfil contador publico",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "1e13314e-cb5d-4531-b77d-5cc067e91f55",
+    "data": [
+      {
+        "text": "Cual ",
+        "userDefined": false
+      },
+      {
+        "text": "es",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      },
+      {
+        "text": " el perfil de egreso de contador publico",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

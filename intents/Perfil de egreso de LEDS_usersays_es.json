@@ -1,0 +1,41 @@
+[
+  {
+    "id": "5f1e7fc3-de40-4797-b85e-763fe7857931",
+    "data": [
+      {
+        "text": "Perfil de LEDS",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "26a1e5f2-8cad-4e26-925e-4bd48d1e6cfd",
+    "data": [
+      {
+        "text": "Perfil de Licenciado en Economia en Desarrollo Sustentable",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "d5eb3343-e5b7-41cc-9b29-2ced4a0cbc72",
+    "data": [
+      {
+        "text": "Perfil de egreso de Licenciado en Economia en Desarrollo Sustentable",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

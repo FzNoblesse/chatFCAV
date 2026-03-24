@@ -1,0 +1,41 @@
+{
+  "id": "645c2657-246c-4331-b6cb-a8cc481dee0f",
+  "name": "Coordinador LA nombre",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "contextoLA",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "El coordinador de la carrera de Licenciado en Administración es el Dr. Cesar Iván Mellado Ibarra.",
+            "El coordinador de LA es el Dr. Cesar Iván Mellado Ibarra."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

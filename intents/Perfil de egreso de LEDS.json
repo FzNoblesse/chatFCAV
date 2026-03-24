@@ -1,0 +1,35 @@
+{
+  "id": "6a3fccf2-b233-4a8c-8b27-1c8e6169f6d4",
+  "name": "Perfil de egreso de LEDS",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Ser un profesionista con capacidad crítica, análisis, sensibilidad social, generadores del cambio, asumiendo los valores de responsabilidad, creatividad, honradez, con el fin de que operen con mayor productividad y competitividad en el entorno de quien lo contraten ya sea privado, público o social, ejerciendo con apego a los valores institucionales y al código de ética."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

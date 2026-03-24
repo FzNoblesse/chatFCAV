@@ -1,0 +1,38 @@
+[
+  {
+    "id": "3530ddf9-d648-47d2-a3a4-c62ca2049e70",
+    "data": [
+      {
+        "text": "sabes como contactar al dr gerardo rivas?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "21c3c39a-6da3-48de-8560-47ab933ce176",
+    "data": [
+      {
+        "text": "como puedo ponerme ",
+        "userDefined": false
+      },
+      {
+        "text": "en",
+        "meta": "@sys.language",
+        "alias": "language",
+        "userDefined": false
+      },
+      {
+        "text": " contacto con el director?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

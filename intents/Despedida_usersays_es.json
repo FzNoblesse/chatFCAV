@@ -1,0 +1,54 @@
+[
+  {
+    "id": "5bb45b7e-caa3-4cb5-a4c3-f8c730674705",
+    "data": [
+      {
+        "text": "ok",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "0c64092a-d298-4ceb-a69e-3c31324dbe71",
+    "data": [
+      {
+        "text": "muchas gracias",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "3437a60c-eda7-4a65-a02e-94ca8940c4e1",
+    "data": [
+      {
+        "text": "ok gracias",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "649aaa20-bfb5-4901-8c29-8732091925e9",
+    "data": [
+      {
+        "text": "gracias",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]
